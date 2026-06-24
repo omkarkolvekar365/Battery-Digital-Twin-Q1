@@ -1,0 +1,4 @@
+Extra dynamics head selection:
+- Chosen target: capacity fade rate (capacity_fade_rate).
+- Need to propagate into data_loader targets and model outputs.
+

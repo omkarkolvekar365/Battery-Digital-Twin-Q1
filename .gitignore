@@ -1,0 +1,17 @@
+venv/
+venv310/
+
+__pycache__/
+*.pyc
+
+Battery-Data-Set-main/
+*.mat
+
+saved_models/
+results/
+plots/
+
+.ipynb_checkpoints/
+
+*.h5
+*.keras
